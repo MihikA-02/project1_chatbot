@@ -112,9 +112,6 @@ src/
 
 Edit **`src/config.js`** → `DEVELOPER` to put your name and GitHub/LinkedIn links in **Settings → About**.
 
-## Screenshots
-
-_Add screenshots here once you've run it: welcome screen, chat with code block, sidebar, settings._
 
 ## Troubleshooting
 
